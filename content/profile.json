@@ -1,0 +1,327 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "lastUpdated": "2026-12-05"
+  },
+  "profile": {
+    "name": "Tan Chee Keat",
+    "role": "AI / ML Engineer & Software Developer",
+    "tagline": "AI Engineer & Full Stack Developer",
+    "location": "Malaysia",
+    "email": "tankeat0613@gmail.com",
+    "phone": "+60 11-5525 0616",
+    "github": "https://github.com/Chee613",
+    "linkedin": "https://www.linkedin.com/in/cheekeat",
+    "portfolio": "https://chee613.github.io",
+    "objective": "Computer Science undergraduate specialising in Artificial Intelligence at University of Malaya, with proven experience in computer vision, mobile machine learning, and full-stack development. Seeking to engineer low-latency AI systems, offline-first mobile applications, and high-impact software products."
+  },
+  "education": [
+    {
+      "institution": "University of Malaya",
+      "degree": "Bachelor of Computer Science (Artificial Intelligence)",
+      "period": "2025 - Present",
+      "gpa": "CGPA: 3.95",
+      "coursework": "Data Structures, Machine Learning, Computer Vision, Algorithms"
+    },
+    {
+      "institution": "Kedah Matriculation College",
+      "degree": "Matriculation Programme, Physical Science",
+      "period": "2024 - 2025",
+      "gpa": "CGPA: 4.0 | MUET: Band 4.5"
+    },
+    {
+      "institution": "Sekolah Menengah Kebangsaan Jitra",
+      "degree": "Sijil Pelajaran Malaysia (SPM), Science Stream",
+      "period": "2019 - 2024",
+      "gpa": "11 As: 9 A+ and 2 A"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Xenber Sdn. Bhd.",
+      "role": "Software Engineer & AI Intern",
+      "location": "Kuala Lumpur, Malaysia",
+      "period": "Jul 2026 - Oct 2026",
+      "bullets": [
+        "Built the XenKYC document processing pipeline using OpenCV, YOLO, and SAM (Segment Anything Model) for real-time edge detection and ID segmentation.",
+        "Implemented on-device text recognition with Google ML Kit alongside AWS Rekognition for 1:1 facial biometric matching and anti-spoof liveness verification.",
+        "Applied Computer Vision algorithms for glare, blur, and tamper detection, integrated with Google Gemini AI for automated semantic data validation."
+      ]
+    }
+  ],
+  "leadership": [
+    {
+      "role": "XenKYC Project Assistant",
+      "organization": "Xenber Sdn. Bhd.",
+      "period": "Jul 2026 - Oct 2026",
+      "bullets": [
+        "Led cross-team coordination between mobile development, backend, and AI developers to ensure on-time delivery of core product features."
+      ]
+    },
+    {
+      "role": "UMCS 2026 Sponsorship and Public Relation Executive Member",
+      "organization": "Persatuan Komputer Universiti Malaya (PEKOM)",
+      "period": "2026",
+      "bullets": [
+        "Responsible for pitching to potential sponsors via email, negotiating partnership benefits, and maintaining consistent follow-ups to secure funding for the summit."
+      ]
+    },
+    {
+      "role": "UM Game Jam 2026 Contest Protocol Executive Member",
+      "organization": "Persatuan Komputer Universiti Malaya (PEKOM)",
+      "period": "2026",
+      "bullets": [
+        "Designed and enforced competition guidelines handbook and judging rubrics.",
+        "Managed game submissions and provided real-time support regarding contest mechanics."
+      ]
+    }
+  ],
+  "skills": {
+    "programming": [
+      "Python",
+      "Kotlin",
+      "Swift",
+      "Java",
+      "JavaScript",
+      "TypeScript",
+      "HTML5",
+      "CSS3",
+      "SQL"
+    ],
+    "ai_ml": [
+      "Computer Vision",
+      "OpenCV",
+      "YOLO",
+      "Segment Anything Model (SAM)",
+      "MediaPipe",
+      "LiteRT",
+      "Google ML Kit",
+      "AWS Rekognition",
+      "Gemini",
+      "RAG"
+    ],
+    "software_tools": [
+      "React",
+      "Jetpack Compose",
+      "Node.js",
+      "Express",
+      "Tailwind CSS",
+      "Firebase",
+      "AWS S3",
+      "DynamoDB",
+      "Git",
+      "GitHub"
+    ],
+    "soft_skills": [
+      "Technical Leadership",
+      "Problem-Solving",
+      "Agile Collaboration",
+      "Public Relations"
+    ],
+    "languages": [
+      "English (Fluent)",
+      "Mandarin (Fluent)",
+      "Bahasa Melayu (Fluent)"
+    ]
+  },
+  "competitions": [
+    {
+      "achievement": "UMPSA Innovation Hackathon",
+      "year": 2026,
+      "result": "Champion",
+      "tier": "champion"
+    },
+    {
+      "achievement": "UMTechnothon",
+      "year": 2026,
+      "result": "Champion",
+      "tier": "champion"
+    },
+    {
+      "achievement": "UM CodeFest",
+      "year": 2026,
+      "result": "Champion",
+      "tier": "champion"
+    },
+    {
+      "achievement": "Sime Darby Property University Hackathon",
+      "year": 2026,
+      "result": "1st Runner Up",
+      "tier": "runner_up_1"
+    },
+    {
+      "achievement": "MUBA Blockchain Hackathon",
+      "year": 2026,
+      "result": "1st Runner Up",
+      "tier": "runner_up_1"
+    },
+    {
+      "achievement": "Google KitaHack",
+      "year": 2026,
+      "result": "1st Runner Up",
+      "tier": "runner_up_1"
+    },
+    {
+      "achievement": "UM MakerXpreneur",
+      "year": 2026,
+      "result": "1st Runner Up",
+      "tier": "runner_up_1"
+    },
+    {
+      "achievement": "Hack The Hustle by GDGoC UM",
+      "year": 2026,
+      "result": "2nd Runner Up",
+      "tier": "runner_up_2"
+    },
+    {
+      "achievement": "UMSprouts 6.0: Entrepreneurial Talent Scouting",
+      "year": 2026,
+      "result": "Top 4 Finalist",
+      "tier": "finalist"
+    },
+    {
+      "achievement": "DOSM Datathon",
+      "year": 2026,
+      "result": "4th Place",
+      "tier": "placement"
+    },
+    {
+      "achievement": "UMDAC Datathon",
+      "year": 2026,
+      "result": "6th Place",
+      "tier": "placement"
+    }
+  ],
+  "projects": [
+    {
+      "id": "xenkyc",
+      "title": "XenKYC - AI-Powered eKYC & Biometric Verification System",
+      "subtitle": "Computer Vision, Facial Biometrics & NLP Entity Matching",
+      "summary": "Automated eKYC document processing and biometric identity verification platform.",
+      "tools": [
+        "Computer Vision",
+        "Facial Biometrics",
+        "NLP Entity Matching",
+        "OpenCV",
+        "YOLO",
+        "SAM",
+        "Google ML Kit",
+        "AWS Rekognition",
+        "Gemini"
+      ],
+      "year": 2026,
+      "bullets": [
+        "Built an automated document processing pipeline using OpenCV, YOLO, and SAM (Segment Anything Model) for real-time edge detection and ID segmentation.",
+        "Implemented on-device text recognition with Google ML Kit alongside AWS Rekognition for 1:1 facial biometric matching and anti-spoof liveness verification.",
+        "Applied Computer Vision algorithms for glare, blur, and tamper detection, integrated with Google Gemini AI for automated semantic data validation."
+      ]
+    },
+    {
+      "id": "isuara",
+      "title": "iSuara",
+      "subtitle": "Offline ML Sign Language Interpreter",
+      "award": "Google KitaHack 2026 - 1st Runner Up",
+      "summary": "Offline sign-to-voice Android app powered by a BiLSTM model with 94.93% accuracy and 28ms latency.",
+      "tools": [
+        "Kotlin",
+        "Jetpack Compose",
+        "MediaPipe",
+        "LiteRT",
+        "Gemini 3.1 Flash Lite",
+        "Google TTS"
+      ],
+      "year": 2026,
+      "bullets": [
+        "Engineered an on-device bidirectional LSTM (BiLSTM) model using MediaPipe and LiteRT, achieving 94.93% accuracy and 28ms inference latency.",
+        "Built a reactive Android UI with Jetpack Compose featuring real-time camera feed inference and offline sign-to-voice translation.",
+        "Integrated Gemini 3.1 Flash Lite for semantic language processing and Google Text-to-Speech for natural audio output."
+      ]
+    },
+    {
+      "id": "ezbill",
+      "title": "Ezbill",
+      "subtitle": "AI-Powered MyInvois Compliance Assistant",
+      "award": "UM CodeFest - Champion",
+      "summary": "AI receipt-to-invoice assistant that extracts OCR data, formats MyInvois JSON, and validates LHDN compliance.",
+      "tools": [
+        "HTML5",
+        "React",
+        "Tailwind CSS",
+        "JamAI Base",
+        "Gemini 2.5 Flash",
+        "Qwen3"
+      ],
+      "year": 2026,
+      "bullets": [
+        "Architected an automated receipt-to-invoice pipeline converting messy physical receipts into LHDN MyInvois-compliant JSON formats.",
+        "Built a retrieval-augmented generation (RAG) validation workflow using JamAI Base to ensure strict regulatory compliance.",
+        "Integrated Gemini 2.5 Flash for OCR entity extraction and deployed ELLM Qwen3 for multilingual conversational assistance."
+      ]
+    },
+    {
+      "id": "rewatt",
+      "title": "Rewatt",
+      "subtitle": "Smartphone-Powered AI Occupancy Sensor",
+      "award": "UMTechnothon 2026 - Champion",
+      "summary": "IoT module that upcycles old smartphones into on-device AI occupancy sensors with mmWave presence sensing and predictive HVAC control to cut building energy costs and e-waste.",
+      "tools": [
+        "Android",
+        "YOLO26N",
+        "Prophet",
+        "Gemini 3.1 Flash Lite",
+        "ESP32-C6",
+        "Firebase",
+        "HLK-LD2412 mmWave",
+        "SHT30"
+      ],
+      "year": 2026,
+      "bullets": [
+        "Upcycled repurposed Android smartphones into edge AI occupancy sensors running YOLO26N vision models and mmWave radar detection.",
+        "Integrated Prophet time-series forecasting and Gemini to optimize HVAC power cycles, significantly reducing facility energy waste.",
+        "Established real-time telemetry over ESP32-C6 Matter and Firebase for centralized sensor monitoring."
+      ]
+    },
+    {
+      "id": "phonix",
+      "title": "Phonix",
+      "subtitle": "E-Waste Upcycling IoT Modular",
+      "award": "UM MakerXpreneur 2026 - 1st Runner Up; UMSprouts 6.0 - Top 4 Finalist",
+      "summary": "E-waste IoT system that turns damaged smartphones into 24/7 CCTV and fire-alert modules with real-time mobile alerts.",
+      "tools": [
+        "Android",
+        "Raspberry Pi RP2040",
+        "SGP41",
+        "HS-S38P"
+      ],
+      "year": 2026,
+      "bullets": [
+        "Repurposed discarded smartphones as 24/7 intelligent CCTV and fire surveillance hubs paired with Raspberry Pi RP2040 microcontrollers.",
+        "Integrated SGP41 VOC/gas sensors and HS-S38P motion detection to trigger instant mobile push alerts upon hazard detection."
+      ]
+    },
+    {
+      "id": "agent-beaver-clever",
+      "title": "Agent Beaver Clever",
+      "subtitle": "Deterministic Workspace Automation Agent",
+      "award": "Hack The Hustle by GDGoC UM - 2nd Runner Up",
+      "summary": "Agentic workspace automation system that converts messy chats and transcripts into reviewed tasks, events, blockers, and Google Workspace actions.",
+      "tools": [
+        "Node.js",
+        "Express",
+        "Gemini 3.1 Flash",
+        "Zod",
+        "Google Workspace",
+        "Google Calendar",
+        "Google Drive",
+        "Telegram",
+        "WhatsApp"
+      ],
+      "year": 2026,
+      "bullets": [
+        "Developed an autonomous workspace orchestration agent parsing unstructured group chats and meeting transcripts into structured action items.",
+        "Enforced strict deterministic output validation with Zod schemas and integrated Gemini 3.1 Flash for conversational reasoning.",
+        "Automated Google Workspace execution (Calendar scheduling, Drive documentation) triggered via WhatsApp and Telegram webhooks."
+      ]
+    }
+  ]
+}
