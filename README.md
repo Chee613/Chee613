@@ -25,6 +25,7 @@
 
 ---
 
+<!-- BEGIN:FEATURED_BUILDS -->
 ## Featured Builds
 
 | Project | Brief | Tech Stack |
@@ -34,6 +35,7 @@
 | **Phonix**<br/>E-Waste Upcycling IoT Modular<br/><sub>UM MakerXpreneur 2026 - 1st Runner Up; UMSprouts 6.0 - Top 4 Finalist</sub> | E-waste IoT system that turns damaged smartphones into 24/7 CCTV and fire-alert modules with real-time mobile alerts. | <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img alt="Raspberry Pi RP2040" src="https://img.shields.io/badge/Raspberry%20Pi%20RP2040-A22846?style=flat-square&logo=raspberrypi&logoColor=white" /> <img alt="SGP41" src="https://img.shields.io/badge/SGP41%20Gas%20Sensor-16A34A?style=flat-square" /> <img alt="HS-S38P" src="https://img.shields.io/badge/HS--S38P%20Motion%20Sensor-F97316?style=flat-square" /> |
 | **Rewatt**<br/>Smartphone-Powered AI Occupancy Sensor<br/><sub>UMTechnothon 2026 - Champion</sub> | IoT module that upcycles old smartphones into on-device AI occupancy sensors with mmWave presence sensing and predictive HVAC control to cut building energy costs and e-waste. | <img alt="Android" src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" /> <img alt="YOLO26N" src="https://img.shields.io/badge/YOLO26N--1920-00FFFF?style=flat-square&logo=yolo&logoColor=black" /> <img alt="Prophet" src="https://img.shields.io/badge/Prophet%20Forecasting-1F4B99?style=flat-square" /> <img alt="Gemini" src="https://img.shields.io/badge/Gemini%203.1%20Flash%20Lite-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" /> <img alt="ESP32-C6" src="https://img.shields.io/badge/ESP32--C6%20Matter-E7352C?style=flat-square&logo=espressif&logoColor=white" /> <img alt="Firebase" src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" /> <img alt="HLK-LD2412 mmWave" src="https://img.shields.io/badge/HLK--LD2412%20mmWave-7C3AED?style=flat-square" /> <img alt="SHT30" src="https://img.shields.io/badge/GY--SHT30-0EA5E9?style=flat-square" /> |
 | **Agent Beaver Clever**<br/>Deterministic Workspace Automation Agent<br/><sub>Hack The Hustle by GDGoC UM - 2nd Runner Up</sub> | Agentic workspace automation system that converts messy chats and transcripts into reviewed tasks, events, blockers, and Google Workspace actions. | <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img alt="Gemini 3.1 Flash" src="https://img.shields.io/badge/Gemini%203.1%20Flash-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" /> <img alt="Zod" src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" /> <img alt="Google Workspace" src="https://img.shields.io/badge/Google%20Workspace-4285F4?style=flat-square&logo=googleworkspace&logoColor=white" /> <img alt="Google Calendar" src="https://img.shields.io/badge/Calendar-4285F4?style=flat-square&logo=googlecalendar&logoColor=white" /> <img alt="Google Drive" src="https://img.shields.io/badge/Drive-34A853?style=flat-square&logo=googledrive&logoColor=white" /> <img alt="Telegram" src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" /> <img alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" /> |
+<!-- END:FEATURED_BUILDS -->
 
 ## Tech Stack
 
@@ -59,6 +61,7 @@
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
 </p>
 
+<!-- BEGIN:COMPETITIONS -->
 ## Competition Highlights
 
 <table>
@@ -71,6 +74,11 @@
   </thead>
   <tbody>
     <tr>
+      <td><strong>UMPSA Innovation Hackathon</strong></td>
+      <td align="center"><img alt="2026" src="https://img.shields.io/badge/2026-111827?style=for-the-badge" /></td>
+      <td align="center"><img alt="Champion" src="https://img.shields.io/badge/Champion-f59e0b?style=for-the-badge" /></td>
+    </tr>
+    <tr>
       <td><strong>UMTechnothon</strong></td>
       <td align="center"><img alt="2026" src="https://img.shields.io/badge/2026-111827?style=for-the-badge" /></td>
       <td align="center"><img alt="Champion" src="https://img.shields.io/badge/Champion-f59e0b?style=for-the-badge" /></td>
@@ -79,6 +87,11 @@
       <td><strong>UM CodeFest</strong></td>
       <td align="center"><img alt="2026" src="https://img.shields.io/badge/2026-111827?style=for-the-badge" /></td>
       <td align="center"><img alt="Champion" src="https://img.shields.io/badge/Champion-f59e0b?style=for-the-badge" /></td>
+    </tr>
+    <tr>
+      <td><strong>Sime Darby Property University Hackathon</strong></td>
+      <td align="center"><img alt="2026" src="https://img.shields.io/badge/2026-111827?style=for-the-badge" /></td>
+      <td align="center"><img alt="1st Runner Up" src="https://img.shields.io/badge/1st%20Runner%20Up-06b6d4?style=for-the-badge" /></td>
     </tr>
     <tr>
       <td><strong>MUBA Blockchain Hackathon</strong></td>
@@ -105,8 +118,19 @@
       <td align="center"><img alt="2026" src="https://img.shields.io/badge/2026-111827?style=for-the-badge" /></td>
       <td align="center"><img alt="Top 4 Finalist" src="https://img.shields.io/badge/Top%204%20Finalist-22c55e?style=for-the-badge" /></td>
     </tr>
+    <tr>
+      <td><strong>DOSM Datathon</strong></td>
+      <td align="center"><img alt="2026" src="https://img.shields.io/badge/2026-111827?style=for-the-badge" /></td>
+      <td align="center"><img alt="4th Place" src="https://img.shields.io/badge/4th%20Place-3b82f6?style=for-the-badge" /></td>
+    </tr>
+    <tr>
+      <td><strong>UMDAC Datathon</strong></td>
+      <td align="center"><img alt="2026" src="https://img.shields.io/badge/2026-111827?style=for-the-badge" /></td>
+      <td align="center"><img alt="6th Place" src="https://img.shields.io/badge/6th%20Place-3b82f6?style=for-the-badge" /></td>
+    </tr>
   </tbody>
 </table>
+<!-- END:COMPETITIONS -->
 
 ## Contribution Snake
 
