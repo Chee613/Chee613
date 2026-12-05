@@ -1,0 +1,64 @@
+name: Sync Profile & Resume
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "assets/**"
+      - "content/**"
+      - "scripts/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Chee613
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install reportlab pypdf pypdfium2
+
+      - name: Render profile, resumes and update README
+        run: |
+          python scripts/render_profile.py
+          python scripts/verify_resumes.py
+
+      - name: Commit generated artifacts if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain output/ README.md)" ]; then
+            git add output/ README.md
+            git commit -m "chore: update generated resume and profile [skip ci]"
+            git push
+          else
+            echo "No generated artifact changes to commit."
+          fi
+
+      - name: Dispatch Ck-portfolio deployment
+        if: ${{ env.PORTFOLIO_DEPLOY_PAT != '' }}
+        env:
+          PORTFOLIO_DEPLOY_PAT: ${{ secrets.PORTFOLIO_DEPLOY_PAT }}
+        run: |
+          PUBLIC_SHA=$(git rev-parse HEAD)
+          echo "Dispatching Ck-portfolio with SHA: $PUBLIC_SHA"
+          curl -f -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $PORTFOLIO_DEPLOY_PAT" \
+            https://api.github.com/repos/Chee613/Ck-portfolio/actions/workflows/deploy.yml/dispatches \
+            -d "{\"ref\":\"main\",\"inputs\":{\"profile_ref\":\"$PUBLIC_SHA\"}}"
+
