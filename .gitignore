@@ -1,25 +1,25 @@
-# Python caches & environments
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-.pytest_cache/
 .venv/
 venv/
+.pytest_cache/
 
-# Secrets & local env
+# Secrets & Environment
 .env
 .env*.local
 *.pem
 *.key
 *.cert
 
-# Temporary & scratch directories
+# Temporary & Scratch
 tmp/
 .superpowers/
 .gemini/
 .claude/
 
-# OS & editor metadata
+# OS & Editors
 .DS_Store
 Thumbs.db
 .vscode/
