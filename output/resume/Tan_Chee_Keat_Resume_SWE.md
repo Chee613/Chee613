@@ -20,7 +20,7 @@ Computer Science undergraduate specialising in Artificial Intelligence at Univer
 ---
 **Xenber Sdn. Bhd.** | Software Engineer & AI Intern | Kuala Lumpur, Malaysia | Jul 2026 - Oct 2026
 - Built the XenKYC document processing pipeline using OpenCV, YOLO, and SAM (Segment Anything Model) for real-time edge detection and ID segmentation.
-- Implemented on-device text recognition with Google ML Kit alongside AWS Rekognition for 1:1 facial biometric matching and anti-spoof liveness verification.
+- Implemented on-device text recognition with Google ML Kit, tuned server-side PaddleOCR with greyscale, padding and contrast preprocessing, and used AWS Rekognition for 1:1 facial biometric matching and anti-spoof liveness verification.
 - Applied Computer Vision algorithms for glare, blur, and tamper detection, integrated with Google Gemini AI for automated semantic data validation.
 
 ## LEADERSHIP EXPERIENCE
@@ -42,7 +42,7 @@ Computer Science undergraduate specialising in Artificial Intelligence at Univer
 ## SKILLS
 ---
 **Programming/Tools:** Python, Kotlin, Swift, Java, JavaScript, TypeScript, HTML5, CSS3, SQL
-**AI & Machine Learning:** Computer Vision, OpenCV, YOLO, Segment Anything Model (SAM), MediaPipe, LiteRT, Google ML Kit, AWS Rekognition, Gemini, RAG
+**AI & Machine Learning:** Computer Vision, OpenCV, YOLO, Segment Anything Model (SAM), MediaPipe, LiteRT, Google ML Kit, PaddleOCR, AWS Rekognition, Gemini, RAG
 **Frameworks & Platforms:** React, Jetpack Compose, Node.js, Express, Tailwind CSS, Firebase, AWS S3, DynamoDB, Git, GitHub
 **Soft Skills & Languages:** Technical Leadership, Problem-Solving, Agile Collaboration, Public Relations | English (Fluent), Mandarin (Fluent), Bahasa Melayu (Fluent)
 
@@ -67,9 +67,9 @@ Computer Science undergraduate specialising in Artificial Intelligence at Univer
 
 ## KEY PROJECTS
 ---
-**XenKYC - AI-Powered eKYC & Biometric Verification System** (Computer Vision, Facial Biometrics & NLP Entity Matching) | Computer Vision, Facial Biometrics, NLP Entity Matching, OpenCV, YOLO, SAM, Google ML Kit, AWS Rekognition, Gemini
+**XenKYC - AI-Powered eKYC & Biometric Verification System** (Computer Vision, Facial Biometrics & NLP Entity Matching) | Computer Vision, Facial Biometrics, NLP Entity Matching, OpenCV, YOLO, SAM, Google ML Kit, PaddleOCR, AWS Rekognition, Gemini
 - Built an automated document processing pipeline using OpenCV, YOLO, and SAM (Segment Anything Model) for real-time edge detection and ID segmentation.
-- Implemented on-device text recognition with Google ML Kit alongside AWS Rekognition for 1:1 facial biometric matching and anti-spoof liveness verification.
+- Implemented on-device text recognition with Google ML Kit, tuned server-side PaddleOCR with greyscale, padding and contrast preprocessing, and used AWS Rekognition for 1:1 facial biometric matching and anti-spoof liveness verification.
 - Applied Computer Vision algorithms for glare, blur, and tamper detection, integrated with Google Gemini AI for automated semantic data validation.
 
 **iSuara** (Offline ML Sign Language Interpreter) | Kotlin, Jetpack Compose, MediaPipe, LiteRT, Gemini 3.1 Flash Lite, Google TTS

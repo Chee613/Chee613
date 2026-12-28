@@ -55,7 +55,7 @@ experience = {
         "period": "Jul 2026 - Oct 2026",
         # XenKYC: document intelligence + eKYC.
         "build": ("OpenCV / YOLO / SAM",
-                  "ML Kit / AWS Rekognition"),
+                  "ML Kit / PaddleOCR / Rekognition"),
         # Glare, blur, tamper & semantic checks.
         # Coordinate mobile, backend and AI teams.
     }

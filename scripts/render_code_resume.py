@@ -187,7 +187,7 @@ def build_sources(data: dict) -> tuple[str, str, dict[str, str]]:
         f'        "period": {json.dumps(exp["period"])},',
         "        # XenKYC: document intelligence + eKYC.",
         '        "build": ("OpenCV / YOLO / SAM",',
-        '                  "ML Kit / AWS Rekognition"),',
+        '                  "ML Kit / PaddleOCR / Rekognition"),',
         "        # Glare, blur, tamper & semantic checks.",
         "        # Coordinate mobile, backend and AI teams.",
         "    }",

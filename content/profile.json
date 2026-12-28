@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "lastUpdated": "2026-12-09"
+    "lastUpdated": "2026-12-28"
   },
   "profile": {
     "name": "Tan Chee Keat",
@@ -44,7 +44,7 @@
       "period": "Jul 2026 - Oct 2026",
       "bullets": [
         "Built the XenKYC document processing pipeline using OpenCV, YOLO, and SAM (Segment Anything Model) for real-time edge detection and ID segmentation.",
-        "Implemented on-device text recognition with Google ML Kit alongside AWS Rekognition for 1:1 facial biometric matching and anti-spoof liveness verification.",
+        "Implemented on-device text recognition with Google ML Kit, tuned server-side PaddleOCR with greyscale, padding and contrast preprocessing, and used AWS Rekognition for 1:1 facial biometric matching and anti-spoof liveness verification.",
         "Applied Computer Vision algorithms for glare, blur, and tamper detection, integrated with Google Gemini AI for automated semantic data validation."
       ]
     }
@@ -105,6 +105,7 @@
       "MediaPipe",
       "LiteRT",
       "Google ML Kit",
+      "PaddleOCR",
       "AWS Rekognition",
       "Gemini",
       "RAG"
@@ -215,13 +216,14 @@
         "YOLO",
         "SAM",
         "Google ML Kit",
+        "PaddleOCR",
         "AWS Rekognition",
         "Gemini"
       ],
       "year": 2026,
       "bullets": [
         "Built an automated document processing pipeline using OpenCV, YOLO, and SAM (Segment Anything Model) for real-time edge detection and ID segmentation.",
-        "Implemented on-device text recognition with Google ML Kit alongside AWS Rekognition for 1:1 facial biometric matching and anti-spoof liveness verification.",
+        "Implemented on-device text recognition with Google ML Kit, tuned server-side PaddleOCR with greyscale, padding and contrast preprocessing, and used AWS Rekognition for 1:1 facial biometric matching and anti-spoof liveness verification.",
         "Applied Computer Vision algorithms for glare, blur, and tamper detection, integrated with Google Gemini AI for automated semantic data validation."
       ]
     },
