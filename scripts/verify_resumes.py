@@ -48,6 +48,9 @@ def verify_formal_pdf(pdf_path: Path, data: dict, expected_projects: list[dict],
         assert comp["achievement"] in text, f"{pdf_path.name}: missing competition '{comp['achievement']}'"
         assert comp["result"] in text, f"{pdf_path.name}: missing result '{comp['result']}'"
 
+    for lead in data.get("leadership", []):
+        assert lead["role"] in text, f"{pdf_path.name}: missing leadership role '{lead['role']}'"
+
     for proj in expected_projects:
         assert proj["title"] in text, f"{pdf_path.name}: missing project '{proj['title']}'"
 

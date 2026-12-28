@@ -98,6 +98,22 @@ def _build_honours_block(competitions: list[dict]) -> list[str]:
     return lines
 
 
+def _format_leadership_labels(leadership: list[dict]) -> list[str]:
+    """Return compact community labels for the Code Resume sidebar."""
+    keyword_labels = (
+        ("GDGoC", "GDGoC UM AI/ML Lead"),
+        ("UMCS", "UMCS 2026 sponsorship"),
+        ("UM Game Jam", "UM Game Jam protocol"),
+        ("XenKYC", "XenKYC coordination"),
+    )
+    labels = []
+    for lead in leadership:
+        role_org = f"{lead.get('role', '')} {lead.get('organization', '')}"
+        matched = next((label for key, label in keyword_labels if key in role_org), None)
+        labels.append(matched or lead.get("role", "")[:24])
+    return labels
+
+
 def build_sources(data: dict) -> tuple[str, str, dict[str, str]]:
     """Build (sidebar_code, main_code, link_targets) from canonical profile data."""
     p = data["profile"]
@@ -149,9 +165,7 @@ def build_sources(data: dict) -> tuple[str, str, dict[str, str]]:
         "",
         "# community",
         "leadership = [",
-        '  "UMCS 2026 sponsorship",',
-        '  "UM Game Jam protocol",',
-        '  "XenKYC coordination",',
+        *[f"  {json.dumps(item)}," for item in _format_leadership_labels(data.get("leadership", []))],
         "]",
     ])
 

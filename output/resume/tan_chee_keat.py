@@ -32,9 +32,10 @@ matriculation = {
 
 # community
 leadership = [
+  "GDGoC UM AI/ML Lead",
+  "XenKYC coordination",
   "UMCS 2026 sponsorship",
   "UM Game Jam protocol",
-  "XenKYC coordination",
 ]
 
 # I build AI that works in the real world.

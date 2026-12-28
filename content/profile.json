@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": "1.0.0",
-    "lastUpdated": "2026-12-05"
+    "lastUpdated": "2026-12-09"
   },
   "profile": {
     "name": "Tan Chee Keat",
@@ -50,6 +50,15 @@
     }
   ],
   "leadership": [
+    {
+      "role": "AI/ML Core Team Lead",
+      "organization": "Google Developer Groups on Campus (GDGoC) Universiti Malaya",
+      "period": "Oct 2026 - Present",
+      "bullets": [
+        "Organised flagship technical events and hands-on workshops in AI and machine learning.",
+        "Delivered two technical workshops on AI Agents."
+      ]
+    },
     {
       "role": "XenKYC Project Assistant",
       "organization": "Xenber Sdn. Bhd.",

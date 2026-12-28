@@ -25,6 +25,10 @@ Computer Science undergraduate specialising in Artificial Intelligence at Univer
 
 ## LEADERSHIP EXPERIENCE
 ---
+**AI/ML Core Team Lead** | Google Developer Groups on Campus (GDGoC) Universiti Malaya | Oct 2026 - Present
+- Organised flagship technical events and hands-on workshops in AI and machine learning.
+- Delivered two technical workshops on AI Agents.
+
 **XenKYC Project Assistant** | Xenber Sdn. Bhd. | Jul 2026 - Oct 2026
 - Led cross-team coordination between mobile development, backend, and AI developers to ensure on-time delivery of core product features.
 
