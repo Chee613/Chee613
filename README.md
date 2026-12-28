@@ -90,7 +90,7 @@
     </tr>
     <tr>
       <td><strong>UM CodeFest</strong></td>
-      <td align="center"><img alt="2026" src="https://img.shields.io/badge/2026-111827?style=for-the-badge" /></td>
+      <td align="center"><img alt="2025" src="https://img.shields.io/badge/2025-111827?style=for-the-badge" /></td>
       <td align="center"><img alt="Champion" src="https://img.shields.io/badge/Champion-f59e0b?style=for-the-badge" /></td>
     </tr>
     <tr>

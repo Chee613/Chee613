@@ -56,7 +56,7 @@ Computer Science undergraduate specialising in Artificial Intelligence at Univer
 | **WEB '26 Virtual Hackathon (Rantau UK)** | 2026 | Champion |
 | **UMPSA Innovation Hackathon** | 2026 | Champion |
 | **UMTechnothon** | 2026 | Champion |
-| **UM CodeFest** | 2026 | Champion |
+| **UM CodeFest** | 2025 | Champion |
 | **Sime Darby Property University Hackathon** | 2026 | 1st Runner Up |
 | **MUBA Blockchain Hackathon** | 2026 | 1st Runner Up |
 | **Google KitaHack** | 2026 | 1st Runner Up |
