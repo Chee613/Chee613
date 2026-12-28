@@ -79,7 +79,8 @@ projects = {
 
 # Awards earned with project teams.
 honours = {
-    "Champion": ("UMPSA Innovation Hackathon", "UMTechnothon",
+    "Champion": ("WEB '26 Virtual Hackathon (Rantau UK)",
+                 "UMPSA Innovation Hackathon", "UMTechnothon",
                  "UM CodeFest"),
     "1st runner-up": ("Sime Darby Property University Hackathon",
                       "MUBA Blockchain Hackathon",

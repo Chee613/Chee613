@@ -74,6 +74,11 @@
   </thead>
   <tbody>
     <tr>
+      <td><strong>WEB '26 Virtual Hackathon (Rantau UK)</strong></td>
+      <td align="center"><img alt="2026" src="https://img.shields.io/badge/2026-111827?style=for-the-badge" /></td>
+      <td align="center"><img alt="Champion" src="https://img.shields.io/badge/Champion-f59e0b?style=for-the-badge" /></td>
+    </tr>
+    <tr>
       <td><strong>UMPSA Innovation Hackathon</strong></td>
       <td align="center"><img alt="2026" src="https://img.shields.io/badge/2026-111827?style=for-the-badge" /></td>
       <td align="center"><img alt="Champion" src="https://img.shields.io/badge/Champion-f59e0b?style=for-the-badge" /></td>

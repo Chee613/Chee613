@@ -53,6 +53,7 @@ Computer Science undergraduate specialising in Artificial Intelligence at Univer
 
 | Achievement | Year | Result |
 | :--- | :---: | :--- |
+| **WEB '26 Virtual Hackathon (Rantau UK)** | 2026 | Champion |
 | **UMPSA Innovation Hackathon** | 2026 | Champion |
 | **UMTechnothon** | 2026 | Champion |
 | **UM CodeFest** | 2026 | Champion |
